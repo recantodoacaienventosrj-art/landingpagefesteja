@@ -1,0 +1,457 @@
+{
+  "projeto": {
+    "nome": "Festeja Kids 2.0",
+    "descricao": "Sistema completo de gestão de festas infantis com controle de visitações, contratos, pagamentos, custos e relatórios financeiros",
+    "versao": "1.0.0",
+    "data_inicio": "2025-01-01",
+    "data_documentacao": "2025-11-27T07:02:15.869039",
+    "tecnologias": {
+      "frontend": [
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS 4",
+        "Wouter",
+        "tRPC Client",
+        "Recharts",
+        "shadcn/ui"
+      ],
+      "backend": [
+        "Node.js 22",
+        "Express 4",
+        "tRPC 11",
+        "Drizzle ORM",
+        "MySQL/TiDB"
+      ],
+      "infraestrutura": [
+        "Manus Platform",
+        "S3 Storage",
+        "Manus OAuth"
+      ],
+      "ferramentas": [
+        "pnpm",
+        "Vite",
+        "ESLint",
+        "TypeScript Compiler"
+      ]
+    },
+    "repositorio": "https://github.com/MSC-Consultoria/Sistema-festejakids2"
+  },
+  "resumo_executivo": {
+    "total_fases": 59,
+    "progresso_geral": "69.04%",
+    "tarefas_concluidas": 272,
+    "tarefas_totais": 394,
+    "banco_de_dados": {
+      "total_tabelas": 9,
+      "total_colunas": 109,
+      "total_foreign_keys": 5
+    },
+    "backend": {
+      "total_routers": 8,
+      "total_procedures": 56,
+      "total_queries": 31,
+      "total_mutations": 11
+    },
+    "frontend": {
+      "total_paginas": 23,
+      "total_linhas_codigo": 8617,
+      "total_chamadas_trpc": 48
+    },
+    "qualidade": {
+      "erros_resolvidos": 15,
+      "erros_alta_severidade": 6,
+      "testes_unitarios": "12+ testes implementados"
+    }
+  },
+  "1_historico_desenvolvimento": {
+    "descricao": "Histórico completo de todas as fases de desenvolvimento do projeto",
+    "metadados": {
+      "data_geracao": "2025-11-27T06:57:05.285707",
+      "projeto": "Festeja Kids 2.0",
+      "versao": "1.0.0",
+      "total_fases": 59,
+      "fases_concluidas": 34,
+      "fases_em_andamento": 14,
+      "fases_pendentes": 11
+    },
+    "estatisticas": {
+      "total_tarefas": 394,
+      "tarefas_concluidas": 272,
+      "tarefas_pendentes": 122,
+      "progresso_geral_percentual": 69.04
+    },
+    "fases": [
+      {
+        "numero": null,
+        "titulo": "Modelagem e Estrutura de Dados",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Criar schema do banco de dados com tabelas: festas, clientes, pagamentos, custos_variaveis, custos_fixos",
+          "Implementar helpers de banco de dados para CRUD de festas",
+          "Implementar helpers de banco de dados para CRUD de clientes",
+          "Implementar helpers de banco de dados para controle de pagamentos",
+          "Implementar helpers de banco de dados para gestão de custos"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 5,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Gestão de Festas",
+        "status": "em_andamento",
+        "tarefas_concluidas": [
+          "Criar interface de listagem de festas com filtros (data, status, cliente)",
+          "Criar formulário de cadastro de nova festa",
+          "Implementar controle de status da festa (agendada, realizada, cancelada)",
+          "Implementar geração automática de código de contrato"
+        ],
+        "tarefas_pendentes": [
+          "Criar formulário de edição de festa existente",
+          "Implementar visualização detalhada de festa individual",
+          "Criar visualização de próximas festas (calendário)"
+        ],
+        "total_tarefas": 7,
+        "progresso_percentual": 57.14
+      },
+      {
+        "numero": null,
+        "titulo": "Gestão de Clientes",
+        "status": "em_andamento",
+        "tarefas_concluidas": [
+          "Criar interface de listagem de clientes",
+          "Implementar busca de clientes"
+        ],
+        "tarefas_pendentes": [
+          "Criar formulário de cadastro de cliente",
+          "Criar formulário de edição de cliente",
+          "Implementar histórico de festas por cliente"
+        ],
+        "total_tarefas": 5,
+        "progresso_percentual": 40.0
+      },
+      {
+        "numero": null,
+        "titulo": "Controle Financeiro",
+        "status": "pendente",
+        "tarefas_concluidas": [],
+        "tarefas_pendentes": [
+          "Criar interface de registro de pagamentos",
+          "Implementar controle de pagamentos parciais",
+          "Implementar cálculo automático de saldo devedor",
+          "Criar visualização de valores a receber",
+          "Criar relatório de inadimplência",
+          "Implementar histórico de pagamentos por festa"
+        ],
+        "total_tarefas": 6,
+        "progresso_percentual": 0.0
+      },
+      {
+        "numero": null,
+        "titulo": "Gestão de Custos",
+        "status": "pendente",
+        "tarefas_concluidas": [],
+        "tarefas_pendentes": [
+          "Criar interface de cadastro de custos variáveis",
+          "Criar interface de cadastro de custos fixos mensais",
+          "Implementar edição de custos",
+          "Implementar cálculo automático de custo por festa",
+          "Implementar cálculo de margem de lucro",
+          "Implementar cálculo de ponto de equilíbrio mensal"
+        ],
+        "total_tarefas": 6,
+        "progresso_percentual": 0.0
+      },
+      {
+        "numero": null,
+        "titulo": "Dashboard e Relatórios",
+        "status": "em_andamento",
+        "tarefas_concluidas": [
+          "Criar dashboard principal com indicadores (festas do mês, faturamento, a receber)"
+        ],
+        "tarefas_pendentes": [
+          "Implementar análise mensal (festas vendidas, valor vendido, valor recebido, ticket médio)",
+          "Implementar análise trimestral",
+          "Implementar análise anual",
+          "Criar gráficos de evolução de vendas",
+          "Criar gráfico de análise de ticket médio",
+          "Criar gráfico de valor por convidado",
+          "Implementar previsão de faturamento",
+          "Implementar análise de lucratividade",
+          "Implementar exportação de relatórios (PDF, Excel)"
+        ],
+        "total_tarefas": 10,
+        "progresso_percentual": 10.0
+      },
+      {
+        "numero": null,
+        "titulo": "Autenticação e Segurança",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Configurar autenticação com Manus OAuth",
+          "Implementar controle de acesso por role (admin/user)",
+          "Configurar proteção de rotas"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 3,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Testes",
+        "status": "em_andamento",
+        "tarefas_concluidas": [
+          "Criar testes para procedures de festas"
+        ],
+        "tarefas_pendentes": [
+          "Criar testes para procedures de pagamentos",
+          "Criar testes para procedures de custos",
+          "Criar testes para cálculos financeiros",
+          "Testar fluxo completo de cadastro de festa até pagamento"
+        ],
+        "total_tarefas": 5,
+        "progresso_percentual": 20.0
+      },
+      {
+        "numero": null,
+        "titulo": "Migração de Dados",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Criar script de importação de dados históricos de 2024",
+          "Criar script de importação de dados históricos de 2025",
+          "Criar script de importação de próximas festas",
+          "Validar integridade dos dados importados"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 4,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Melhorias e Ajustes Finais",
+        "status": "pendente",
+        "tarefas_concluidas": [],
+        "tarefas_pendentes": [
+          "Ajustar responsividade mobile",
+          "Implementar loading states e feedback visual",
+          "Implementar tratamento de erros",
+          "Adicionar validações de formulários",
+          "Otimizar performance de queries",
+          "Criar documentação de uso do sistema"
+        ],
+        "total_tarefas": 6,
+        "progresso_percentual": 0.0
+      },
+      {
+        "numero": null,
+        "titulo": "Importação de Contratos em PDF",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Extrair dados dos contratos de novembro 2025",
+          "Extrair dados dos contratos de dezembro 2025",
+          "Extrair dados dos contratos de 2026",
+          "Validar dados extraídos dos PDFs",
+          "Importar festas futuras no banco de dados"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 5,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Validação Cruzada de Dados",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Analisar planilhas de próximos eventos",
+          "Comparar dados das planilhas com banco de dados",
+          "Identificar festas faltantes ou duplicadas",
+          "Corrigir divergências de valores e datas",
+          "Sincronizar todos os dados"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 5,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Limpeza de Banco de Dados",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Limpar tabela de pagamentos",
+          "Limpar tabela de festas",
+          "Limpar tabela de clientes",
+          "Limpar tabela de custos variáveis",
+          "Limpar tabela de custos fixos",
+          "Verificar limpeza completa"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 6,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Importação de Próximasfestas.xlsx (Fonte Única)",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Analisar estrutura da planilha",
+          "Criar script de importação dedicado",
+          "Importar clientes da planilha",
+          "Importar festas da planilha",
+          "Validar dados importados"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 5,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Importação Completa de Todas as Informações da Planilha",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Analisar todas as colunas da planilha Próximasfestas.xlsx",
+          "Adicionar campos de pagamento detalhados (Pagamento 1, 2, 3)",
+          "Atualizar schema do banco de dados",
+          "Criar tabela de pagamentos individuais",
+          "Reimportar dados com todas as informações",
+          "Atualizar interface para exibir pagamentos"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 6,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Correção de Campos Faltantes",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Verificar campos atuais no schema de festas",
+          "Confirmar que Código, Data de Fechamento, Data da Festa e Número de Convidados existem",
+          "Verificar se os dados foram importados corretamente",
+          "Atualizar interface para exibir todos os campos"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 4,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Funcionalidade de Adicionar Nova Festa",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Criar página de formulário de nova festa",
+          "Implementar seleção de cliente existente ou cadastro de novo cliente",
+          "Adicionar validação de campos obrigatórios",
+          "Implementar geração automática de código de contrato",
+          "Criar procedure tRPC para cadastro de festa",
+          "Adicionar feedback de sucesso/erro",
+          "Redirecionar para lista de festas após cadastro",
+          "Criar testes unitários para criação de festas"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 8,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Correção de Páginas 404",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Identificar rotas que levam a 404",
+          "Corrigir links quebrados na navegação",
+          "Traduzir página 404 para português",
+          "Ajustar tema escuro na página 404",
+          "Testar todas as rotas do sistema"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 5,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Correções e Melhorias Solicitadas",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Corrigir cálculo de ticket médio para considerar apenas festas realizadas",
+          "Adicionar opção de cadastrar novo cliente no formulário de festa",
+          "Criar aba de calendário mensal mostrando quantidade de festas por mês",
+          "Criar aba de custos para inserir custos de cada festa",
+          "Implementar visualização de custos variáveis e fixos",
+          "Implementar cadastro e exclusão de custos"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 6,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Novas Funcionalidades Solicitadas",
+        "status": "em_andamento",
+        "tarefas_concluidas": [
+          "Criar aba de Agenda em formato de calendário",
+          "Integrar com Google Calendar para inserir festas de janeiro",
+          "Fazer commit do projeto no repositório GitHub",
+          "Criar linha do tempo do projeto",
+          "Criar aba Financeiro com dashboard completo",
+          "Criar formulário de registro de pagamentos (valor, código contrato, forma de pagamento)"
+        ],
+        "tarefas_pendentes": [
+          "Implementar busca de festa por código de contrato",
+          "Vincular pagamentos às festas automaticamente"
+        ],
+        "total_tarefas": 8,
+        "progresso_percentual": 75.0
+      },
+      {
+        "numero": null,
+        "titulo": "Recursos Visuais (Gráficos)",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Instalar biblioteca de gráficos (Recharts)",
+          "Adicionar gráfico de evolução mensal de faturamento",
+          "Adicionar gráfico de pizza de recebimentos vs a receber",
+          "Adicionar gráfico de barras de festas por mês",
+          "Criar aba Relatórios com dashboards visuais",
+          "Implementar gráfico de análise trimestral",
+          "Implementar gráfico de análise anual",
+          "Adicionar gráfico de custos vs receita"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 8,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Acompanhamento de Pagamentos e Projeção Financeira",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Criar procedure para calcular status de pagamento (em dia, atrasado, quitado)",
+          "Implementar validação de parcela mínima (R$ 500/mês)",
+          "Implementar validação de quitação 10 dias antes do evento",
+          "Criar aba de Acompanhamento de Pagamentos",
+          "Implementar tabela de clientes com status de pagamento",
+          "Adicionar alertas visuais (cores) para status",
+          "Criar projeção financeira para próximos 12 meses",
+          "Implementar gráfico de fluxo de recebimento projetado",
+          "Adicionar comparativo: recebimento esperado vs realizado"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 9,
+        "progresso_percentual": 100.0
+      },
+      {
+        "numero": null,
+        "titulo": "Commit no GitHub",
+        "status": "concluida",
+        "tarefas_concluidas": [
+          "Configurar repositório remoto do GitHub",
+          "Adicionar todos os arquivos ao staging",
+          "Fazer commit com mensagem descritiva",
+          "Push para o repositório remoto",
+          "Verificar commit no GitHub"
+        ],
+        "tarefas_pendentes": [],
+        "total_tarefas": 5,
+        "progresso_percentual": 100.0
+      },
+      {
+(Content truncated due to size limit. Use page ranges or line ranges to read remaining content)

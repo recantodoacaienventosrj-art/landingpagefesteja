@@ -1,0 +1,333 @@
+{
+  "projeto": {
+    "nome": "Festeja Kids - Landing Page + CRM",
+    "versao": "5.0",
+    "data_inicio": "2025-12-04",
+    "data_atualizacao": "2025-12-04",
+    "status": "Em produção",
+    "autor": "Manus AI"
+  },
+  "objetivo": {
+    "principal": "Criar uma landing page de alta conversão para captura de leads e um CRM integrado para gestão do funil de vendas",
+    "secundarios": [
+      "Capturar leads interessados em festas infantis",
+      "Permitir agendamento de visitas ao salão",
+      "Trackear conversões para otimização de campanhas",
+      "Integrar com Meta Ads e Google Ads"
+    ]
+  },
+  "timeline": {
+    "fases": [
+      {
+        "fase": 1,
+        "nome": "Análise e Planejamento",
+        "data": "2025-12-04",
+        "atividades": [
+          "Análise dos requisitos do projeto",
+          "Leitura dos arquivos do projeto compartilhado",
+          "Extração de dados do orçamento 2026",
+          "Definição da arquitetura Full Stack"
+        ],
+        "status": "Concluído"
+      },
+      {
+        "fase": 2,
+        "nome": "Configuração do Ambiente",
+        "data": "2025-12-04",
+        "atividades": [
+          "Inicialização do projeto web (webdev_init_project)",
+          "Upgrade para Full Stack (web-db-user)",
+          "Configuração do banco de dados PostgreSQL",
+          "Criação do schema de leads e interações"
+        ],
+        "status": "Concluído"
+      },
+      {
+        "fase": 3,
+        "nome": "Desenvolvimento Backend",
+        "data": "2025-12-04",
+        "atividades": [
+          "Criação das procedures TRPC para leads",
+          "Endpoints de CRUD de leads",
+          "Endpoints de envio de orçamento por email",
+          "Endpoints de confirmação de visita",
+          "Testes unitários com Vitest"
+        ],
+        "status": "Concluído"
+      },
+      {
+        "fase": 4,
+        "nome": "Desenvolvimento Frontend v1",
+        "data": "2025-12-04",
+        "atividades": [
+          "Landing page completa com múltiplas seções",
+          "Formulário de captura de leads",
+          "Dashboard CRM para admin",
+          "Integração com GTM, GA4 e Facebook Pixel"
+        ],
+        "status": "Concluído"
+      },
+      {
+        "fase": 5,
+        "nome": "Simplificação do Funil v2-v5",
+        "data": "2025-12-04",
+        "atividades": [
+          "Reorganização para 2 etapas principais",
+          "Remoção de seções secundárias",
+          "Home: apenas formulário + 3 botões",
+          "Agendar: apenas calendário + formulário",
+          "Página de obrigado para conversão final"
+        ],
+        "status": "Concluído"
+      }
+    ]
+  },
+  "estrutura_funil": {
+    "etapa_1": {
+      "nome": "Receba nosso orçamento",
+      "pagina": "/",
+      "objetivo": "Captura inicial de lead (interesse)",
+      "campos": ["nome", "email", "telefone (opcional)"],
+      "acao": "Enviar PDF do orçamento por email",
+      "evento_tracking": "lead_captured",
+      "peso_funil": "Baixo - contato passivo"
+    },
+    "etapa_2": {
+      "nome": "Agende sua visita",
+      "pagina": "/agendar",
+      "objetivo": "Lead qualificado agendando visita",
+      "campos": ["nome", "telefone", "email (opcional)", "data", "horário"],
+      "acao": "Agendar visita ao salão",
+      "evento_tracking": "visit_scheduled",
+      "peso_funil": "Médio - lead qualificado"
+    },
+    "etapa_3": {
+      "nome": "Contrato fechado",
+      "pagina": "/obrigado",
+      "objetivo": "Conversão final - cliente pagou",
+      "acao": "Página de agradecimento",
+      "evento_tracking": "contract_signed",
+      "peso_funil": "Alto - conversão final"
+    }
+  },
+  "tracking_configurado": {
+    "google_tag_manager": {
+      "id": "GTM-5DXWTF4K",
+      "status": "Ativo"
+    },
+    "google_analytics": {
+      "id": "G-CRM196CS2N",
+      "status": "Ativo"
+    },
+    "facebook_pixel": {
+      "id": "1488483383277694",
+      "status": "Ativo"
+    },
+    "eventos": [
+      {
+        "nome": "lead_captured",
+        "descricao": "Lead preencheu formulário de orçamento",
+        "pagina": "/"
+      },
+      {
+        "nome": "visit_scheduled",
+        "descricao": "Lead agendou visita ao salão",
+        "pagina": "/agendar"
+      },
+      {
+        "nome": "contract_signed",
+        "descricao": "Cliente fechou contrato",
+        "pagina": "/obrigado"
+      },
+      {
+        "nome": "button_click",
+        "descricao": "Clique em qualquer botão",
+        "pagina": "Todas"
+      },
+      {
+        "nome": "scroll_depth",
+        "descricao": "Profundidade de scroll (25%, 50%, 75%, 100%)",
+        "pagina": "Todas"
+      },
+      {
+        "nome": "time_on_site",
+        "descricao": "Tempo no site (30s, 60s, 120s, 300s)",
+        "pagina": "Todas"
+      },
+      {
+        "nome": "form_start",
+        "descricao": "Usuário começou a preencher formulário",
+        "pagina": "/ e /agendar"
+      },
+      {
+        "nome": "whatsapp_click",
+        "descricao": "Clique no botão de WhatsApp",
+        "pagina": "Todas"
+      }
+    ]
+  },
+  "tecnologias": {
+    "frontend": {
+      "framework": "React 19",
+      "estilizacao": "Tailwind CSS 4",
+      "componentes": "shadcn/ui",
+      "animacoes": "Framer Motion",
+      "roteamento": "Wouter",
+      "formularios": "React Hook Form + Zod"
+    },
+    "backend": {
+      "runtime": "Node.js",
+      "framework": "Express",
+      "api": "tRPC",
+      "orm": "Drizzle ORM",
+      "banco_dados": "PostgreSQL"
+    },
+    "integrações": {
+      "tracking": ["Google Tag Manager", "Google Analytics 4", "Facebook Pixel"],
+      "email": "Pendente integração (Resend/SendGrid)"
+    }
+  },
+  "banco_dados": {
+    "tabelas": [
+      {
+        "nome": "leads",
+        "campos": [
+          "id (serial, PK)",
+          "nome (varchar)",
+          "email (varchar)",
+          "telefone (varchar)",
+          "data_evento (timestamp)",
+          "data_visita_preferencia (timestamp)",
+          "quer_agendar_visita (boolean)",
+          "status (varchar: novo, contatado, visitou, fechou_contrato, perdido)",
+          "origem (varchar)",
+          "utm_source, utm_medium, utm_campaign, utm_term, utm_content",
+          "created_at, updated_at"
+        ]
+      },
+      {
+        "nome": "lead_interactions",
+        "campos": [
+          "id (serial, PK)",
+          "lead_id (FK)",
+          "tipo (varchar)",
+          "descricao (text)",
+          "created_at"
+        ]
+      },
+      {
+        "nome": "tracking_events",
+        "campos": [
+          "id (serial, PK)",
+          "event_name (varchar)",
+          "event_data (jsonb)",
+          "page_url (varchar)",
+          "session_id (varchar)",
+          "created_at"
+        ]
+      }
+    ]
+  },
+  "paginas": {
+    "publicas": [
+      {
+        "rota": "/",
+        "nome": "Home",
+        "descricao": "Landing page com formulário de orçamento",
+        "componentes": ["Header", "Hero com formulário", "3 botões CTA"]
+      },
+      {
+        "rota": "/agendar",
+        "nome": "Agendar Visita",
+        "descricao": "Página de agendamento com calendário",
+        "componentes": ["Header", "Calendário", "Formulário", "Seletor de horário"]
+      },
+      {
+        "rota": "/visita-agendada",
+        "nome": "Visita Agendada",
+        "descricao": "Confirmação de visita agendada",
+        "componentes": ["Mensagem de sucesso", "Próximos passos"]
+      },
+      {
+        "rota": "/obrigado",
+        "nome": "Obrigado",
+        "descricao": "Página de conversão final",
+        "componentes": ["Mensagem de parabéns", "CTAs para WhatsApp e Instagram"]
+      },
+      {
+        "rota": "/contrato-fechado",
+        "nome": "Contrato Fechado",
+        "descricao": "Página alternativa de conversão",
+        "componentes": ["Mensagem de sucesso", "Tracking de compra"]
+      }
+    ],
+    "admin": [
+      {
+        "rota": "/admin",
+        "nome": "Dashboard",
+        "descricao": "Métricas e estatísticas de leads"
+      },
+      {
+        "rota": "/admin/leads",
+        "nome": "Leads",
+        "descricao": "Lista de leads com filtros"
+      },
+      {
+        "rota": "/admin/calendario",
+        "nome": "Calendário",
+        "descricao": "Visitas agendadas"
+      },
+      {
+        "rota": "/admin/relatorios",
+        "nome": "Relatórios",
+        "descricao": "Relatórios de conversão"
+      },
+      {
+        "rota": "/admin/configuracoes",
+        "nome": "Configurações",
+        "descricao": "Configurações do sistema"
+      }
+    ]
+  },
+  "checkpoints": [
+    {
+      "versao": "82b1fc90",
+      "descricao": "Projeto inicial criado"
+    },
+    {
+      "versao": "62e8ca07",
+      "descricao": "Landing page + CRM completos"
+    },
+    {
+      "versao": "17c8e312",
+      "descricao": "Google Analytics integrado"
+    },
+    {
+      "versao": "c60e81da",
+      "descricao": "Facebook Pixel integrado"
+    },
+    {
+      "versao": "af1b23e8",
+      "descricao": "Funil reorganizado com tracking avançado"
+    },
+    {
+      "versao": "3cc0a02b",
+      "descricao": "Funil simplificado em 2 etapas"
+    },
+    {
+      "versao": "dfb3ac3e",
+      "descricao": "Páginas separadas (Home, Agendar, Obrigado)"
+    },
+    {
+      "versao": "6ba26206",
+      "descricao": "Páginas simplificadas - versão final v5.0"
+    }
+  ],
+  "proximos_passos": [
+    "Integrar serviço de email (Resend/SendGrid)",
+    "Adicionar fotos reais do salão",
+    "Configurar gatilhos no GTM",
+    "Criar campanha Meta Ads",
+    "Desenvolver CRM completo no backend"
+  ]
+}
